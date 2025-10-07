@@ -1,0 +1,19 @@
+/* Selector ID */
+#atas {
+    background-color: red;
+    color: white;
+    font-size: 25px;
+    text-align: center;
+}
+
+/* Selector Tag */
+h1 {
+    color: black;
+}
+
+/* Selector Class */
+.isi {
+    font-family: Arial;
+    font-size: 35px;
+    color: blue;
+}
